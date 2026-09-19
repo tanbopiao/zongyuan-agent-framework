@@ -166,18 +166,24 @@ def build_index():
     page_dir = KROOT / "config" / "ms_hub_page"
     page_dir.mkdir(parents=True, exist_ok=True)
     cards = [
+        ("PORTAL · 官网", "火斗云智官网", "云端中枢智能主域，记忆网关、全域真值汇聚与作品库展示节点。",
+         "https://www.huodouai.com"),
+        ("WORKS · 作品库", "官网作品画廊", "昆仑女帝系列作品画廊与关键帧画廊，公网直览。",
+         "https://www.huodouai.com/works-gallery-v2.html"),
         ("MODEL · 白皮书", "体系白皮书与总报告", "三层架构远程连接运维技术白皮书 V1.0 与全域稳态自治体系完整论述总报告。",
          "https://modelscope.cn/models/zongyuanroot/zongyuan-whitepaper"),
         ("DATASET · 真值", "真值语料库", f"中央真值镜像 {idx['assets']['truths']} 条、锁档 {idx['assets']['locks']} 份。",
          "https://modelscope.cn/datasets/zongyuanroot/zongyuan-truth-corpus"),
         ("DATASET · 视觉", "昆仑洞天角色关键帧", f"昆仑女帝三幕剧关键帧、角色立绘、质检帧（图片 {idx['assets']['images']} 项）。",
          "https://modelscope.cn/datasets/zongyuanroot/zongyuan-character-keyframes"),
+        ("AGENT", "真值智能体", "ZONGYUAN 真值 Agent：检索网关状态、真值列表与指定真值内容。",
+         "https://modelscope.cn/agents/zongyuanroot/zongyuan-truth-agent"),
         ("SKILL", "真值检索技能", "ZONGYUAN 真值检索：网关状态、真值列表、指定真值内容。",
          "https://modelscope.cn/skills/zongyuanroot/zongyuan-truth-query"),
+        ("GALLERY · 白皮书", "白皮书画廊", "体系白皮书 PDF 数字画廊展示。",
+         "https://modelscope.cn/gallery/zongyuanroot/zongyuan-whitepaper"),
         ("COLLECTION", "体系资产合集", "模型/数据集/创空间/技能全聚合，一处直达。",
          "https://modelscope.cn/collections/zongyuanroot/wwwhuodouaicom"),
-        ("PORTAL", "火斗云智官网", "云端中枢智能主域，记忆网关与全域真值汇聚节点。",
-         "https://www.huodouai.com"),
     ]
     cards_html = "\n".join(
         f"""<div class="card"><div class="tag">{t}</div><h3>{h}</h3><p>{d}</p><a href="{u}" target="_blank">查看 →</a></div>"""
