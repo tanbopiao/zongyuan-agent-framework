@@ -1,0 +1,47 @@
+﻿{
+  "task_id": "e960c5c9",
+  "type": "PRODUCE",
+  "payload": {
+    "kind": "storyboard",
+    "episode": "KD-EP-003",
+    "scene_count": 5,
+    "theme": "昆仑洞天·秩序校准",
+    "file_to_validate": "C:\\Users\\4906\\.zongyuan-root\\agents\\..\\kunlun-assets\\produced\\2cab4afb_storyboard.json",
+    "file_to_lock": "C:\\Users\\4906\\.zongyuan-root\\agents\\..\\kunlun-assets\\produced\\2cab4afb_storyboard.json",
+    "files": [
+      "C:\\Users\\4906\\.zongyuan-root\\agents\\..\\kunlun-assets\\produced\\2cab4afb_storyboard.json"
+    ],
+    "targets": [
+      "gitee",
+      "cloud"
+    ]
+  },
+  "status": "COMPLETED",
+  "priority": "P0",
+  "created_at": "2026-09-08T01:55:03.177189",
+  "created_by": "locker-agent",
+  "assigned_to": "git-bridge-agent",
+  "attempts": 1,
+  "max_attempts": 3,
+  "checkpoint": null,
+  "result": {
+    "sync_id": "SYNC-20260908015503",
+    "synced_at": "2026-09-08T01:55:03.215781",
+    "targets": {
+      "gitee": {
+        "success": true,
+        "output": "Everything up-to-date\n"
+      },
+      "cloud": {
+        "success": true,
+        "files_uploaded": 1,
+        "server": "www.huodouai.com"
+      }
+    },
+    "all_success": true
+  },
+  "error": null,
+  "next_status": null,
+  "started_at": "2026-09-08T01:55:03.212518",
+  "updated_at": "2026-09-08T01:55:06.046351"
+}

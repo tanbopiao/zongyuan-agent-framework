@@ -1,0 +1,8 @@
+#!/bin/bash
+# ZONGYUAN-ROOT pre-commit hook
+# 调用Python合规筛查脚本
+# 安装: cp此文件到 .git/hooks/pre-commit && chmod +x
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+python3 "$SCRIPT_DIR/pre-commit.py"
+exit $?

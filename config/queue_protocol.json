@@ -1,0 +1,21 @@
+{
+  "protocol_version": "v1.0",
+  "queue_base": "agents/queue/",
+  "task_schema": {
+    "task_id": "唯一任务ID（UUID）",
+    "type": "任务类型（PRODUCE/VALIDATE/LOCK/SYNC/INSPECT）",
+    "payload": "任务负载（文件路径/参数/元数据）",
+    "status": "PENDING/IN_PROGRESS/VALIDATE_REQUIRED/LOCK_REQUIRED/SYNC_REQUIRED/COMPLETED/FAILED",
+    "priority": "P0/P1/P2/P3",
+    "created_at": "创建时间ISO8601",
+    "created_by": "创建者Agent ID",
+    "assigned_to": "分配给哪个Agent",
+    "attempts": "重试次数",
+    "max_attempts": "最大重试次数（默认3）",
+    "checkpoint": "断点续跑快照路径",
+    "result": "执行结果摘要",
+    "error": "错误信息（失败时）"
+  },
+  "lock_mechanism": "任务被消费时重命名为 .lock 文件，完成后移到completed或failed",
+  "retry_policy": "失败后指数退避（1s/2s/4s），最多3次，超过移到failed"
+}
