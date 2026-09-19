@@ -240,6 +240,8 @@ def sync_collection(token):
         ("dataset", "zongyuanroot/zongyuan-character-keyframes", 5, "角色关键帧"),
         ("studio", "zongyuanroot/zongyuan-hub", 6, "体系中枢展示站"),
         ("skill", "zongyuanroot/zongyuan-truth-query", 7, "真值检索技能"),
+        ("dataset", "zongyuanroot/qwen-gguf-models", 8, "Qwen GGUF 量化模型索引"),
+        # 死路（勿重试）：合集 item_type oneof 校验不支持 agent 类目，Agent 展示由 zongyuan-hub 门户承载
     ]
     missing = [w for w in want if (w[0], w[1]) not in have]
     if not missing:
