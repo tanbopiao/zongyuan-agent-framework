@@ -27,6 +27,7 @@ REPOS = {
     "zongyuan-truth-corpus": ("datasets", [
         (KROOT / "config" / "central-truths", "central-truths"),
         (KROOT / "locks", "locks"),
+        (KROOT / "meta-rules", "meta-rules"),
     ]),
     "zongyuan-character-keyframes": ("datasets", [
         (KROOT / "media-library" / "images", "media-images"),
