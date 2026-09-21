@@ -1,3 +1,7 @@
+import subprocess, os
+# 自动记忆召回
+subprocess.run(["bash", "scripts/memory_bootstrap.sh"], capture_output=True)
+
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """心跳 v2：全域自动同步对账 + 自动调优优化机制
