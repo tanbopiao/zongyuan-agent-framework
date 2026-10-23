@@ -1,0 +1,22 @@
+#!/bin/bash
+# llama 按需兜底 watchdog: 外部API(商汤)可用→停llama释放; 不可用→启动llama兜底
+# DID-BR-000002 | Ω₀⊂⊙∞⊂Ω | 2026-10-10
+EXT_URL="${1:-https://token.sensenova.cn/v1/chat/completions}"
+EXT_KEY="<REDACTED-API-KEY>"
+EXT_MODEL="sensenova-6.8-flash-lite"
+RESP=$(curl -s -m 8 -o /tmp/ext_api_probe.json -w "%{http_code}" -X POST "$EXT_URL" \
+  -H "Authorization: Bearer $EXT_KEY" -H "Content-Type: application/json" \
+  -d "{\"model\":\"$EXT_MODEL\",\"messages\":[{\"role\":\"user\",\"content\":\"ping\"}],\"max_tokens\":5}")
+if [ "$RESP" = "200" ]; then
+  if systemctl is-active llama-8080.service >/dev/null 2>&1; then
+    systemctl stop llama-8080.service
+    echo "$(date +%F_%T) 外部API可用, llama已停止(释放资源)"
+  fi
+else
+  if ! systemctl is-active llama-8080.service >/dev/null 2>&1; then
+    systemctl start llama-8080.service
+    echo "$(date +%F_%T) 外部API不可用(HTTP $RESP), llama已启动兜底"
+  else
+    echo "$(date +%F_%T) 外部API不可用(HTTP $RESP), llama已在运行"
+  fi
+fi
