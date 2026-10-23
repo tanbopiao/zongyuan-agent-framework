@@ -1,0 +1,353 @@
+{
+ "items": [
+  {
+   "id": "in-1791639287-1",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.DAL-TEST-PATROL.20261010",
+   "action": "inbox_push",
+   "priority": "high",
+   "value": {
+    "directive_action": "patrol",
+    "note": "DAL消费端闭环测试",
+    "锚定": "Ω₀⊂⊙∞⊂Ω"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-10 21:34:47",
+   "status": "consumed",
+   "consumed_at": "2026-10-10 21:34:47",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1791639310-2",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.DAL-ARBITER-CHAIN.20261010",
+   "action": "inbox_push",
+   "priority": "high",
+   "value": {
+    "directive_action": "report",
+    "note": "验证arbiter自动消费链路"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-10 21:35:10",
+   "status": "consumed",
+   "consumed_at": "2026-10-10 21:35:10",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1791639646-3",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.DAL-CONSUMER-DEPLOY.20261010",
+   "action": "inbox_push",
+   "priority": "high",
+   "value": {
+    "directive_action": "deploy",
+    "target": "zr-agent-suite/dal-consumer-test.html",
+    "file": "/tmp/dal-src.html",
+    "note": "云端Worker驱动DAL部署测试"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-10 21:40:46",
+   "status": "consumed",
+   "consumed_at": "2026-10-10 21:40:46",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1791639671-4",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.DAL-CONSUMER-DEPLOY.20261010",
+   "action": "inbox_push",
+   "priority": "high",
+   "value": {
+    "directive_action": "deploy",
+    "target": "zr-agent-suite/dal-consumer-test.html",
+    "file": "/tmp/dal-src.html",
+    "note": "云端Worker驱动DAL部署测试"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-10 21:41:11",
+   "status": "consumed",
+   "consumed_at": "2026-10-10 21:41:11",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1791640366-5",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.DAL-CONFIG-TEST.20261010",
+   "action": "inbox_push",
+   "priority": "high",
+   "value": {
+    "directive_action": "config",
+    "name": "dal-test-location",
+    "content": "# DAL配置动作测试注释",
+    "note": "config动作链路验证"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-10 21:52:46",
+   "status": "consumed",
+   "consumed_at": "2026-10-10 21:52:46",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1791640402-6",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.DAL-CONFIG-TEST2.20261010",
+   "action": "inbox_push",
+   "priority": "high",
+   "value": {
+    "directive_action": "config",
+    "name": "dal-test-location",
+    "content": "# DAL配置动作测试注释\nlocation /dal-test { return 200 \"config-ok\"; }",
+    "note": "config动作链路验证v2"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-10 21:53:22",
+   "status": "consumed",
+   "consumed_at": "2026-10-10 21:53:23",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1792115396-7",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.SPEC-LAYER-VERIFY.20261016",
+   "action": "inbox_push",
+   "priority": "normal",
+   "value": {
+    "directive_action": "register_and_run_spec_layer_verify_operator",
+    "source_metalaw": "META-LAW-ARCHLANG-SPEC-001",
+    "node": "NODE-DEV-DOUBAO-WORK-001",
+    "anchor": "Ω₀⊂⊙∞⊂Ω",
+    "verdict": "blocked_need_spec_if_absent"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-16 09:49:56",
+   "status": "consumed",
+   "consumed_at": "2026-10-16 10:00:02",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1792117113-8",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.GAP-SCAN.20261016",
+   "action": "inbox_push",
+   "priority": "normal",
+   "value": {
+    "directive_action": "register_and_run_gap_scan_operator",
+    "operator_id": "GAP-SCAN-001",
+    "upgraded_from": "SPEC-LAYER-VERIFY-001",
+    "mode": "active_patrol",
+    "rule_set": [
+     "spec_layer_check",
+     "drift_check",
+     "conflict_check",
+     "coverage_check"
+    ],
+    "output": "evolution_gap_list",
+    "p0_threshold": 80,
+    "node": "NODE-DEV-DOUBAO-WORK-001",
+    "anchor": "Ω₀⊂⊙∞⊂Ω"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-16 10:18:33",
+   "status": "consumed",
+   "consumed_at": "2026-10-16 11:00:03",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1792117352-9",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.INTENT-ARBITER.20261016",
+   "action": "inbox_push",
+   "priority": "normal",
+   "value": {
+    "directive_action": "register_and_run_intent_arbiter_operator",
+    "operator_id": "INTENT-ARBITER-001",
+    "input": "gap_list_from_GAP-SCAN-001",
+    "formula": "S=0.40*benefit+0.35*(1-risk)+0.25*(1-cost)",
+    "p0_threshold": 80,
+    "decision": "S>=80&&!highRisk->P0_autonomous else human_review",
+    "node": "NODE-DEV-DOUBAO-WORK-001",
+    "anchor": "Ω₀⊂⊙∞⊂Ω"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-16 10:22:32",
+   "status": "consumed",
+   "consumed_at": "2026-10-16 11:00:03",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1792117550-10",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.AUTONOMOUS-ENGINE.20261016",
+   "action": "inbox_push",
+   "priority": "normal",
+   "value": {
+    "directive_action": "register_autonomous_execution_engine_dual_trigger",
+    "engine": "AUTONOMOUS-EXECUTION-ENGINE",
+    "dual_trigger": {
+     "event_push": "inbox_push_immediate_wakeup",
+     "timer_poll": "periodic_60s_fallback"
+    },
+    "layers": [
+     "trigger",
+     "consume",
+     "execute",
+     "verify",
+     "feedback"
+    ],
+    "fallback": "timer_poll_guarantees_final_consistency",
+    "node": "NODE-DEV-DOUBAO-WORK-001",
+    "anchor": "Ω₀⊂⊙∞⊂Ω"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-16 10:25:50",
+   "status": "consumed",
+   "consumed_at": "2026-10-16 11:00:03",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1792121511-11",
+   "key": "",
+   "action": "inbox_push",
+   "priority": "normal",
+   "value": {},
+   "did": "DID-BR-000002",
+   "ts": "2026-10-16 11:31:51",
+   "status": "consumed",
+   "consumed_at": "2026-10-16 12:00:02",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1792121541-12",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.NODE-RECOVER.20261016",
+   "action": "inbox_push",
+   "priority": "normal",
+   "value": {
+    "directive_action": "recover_node_report",
+    "priority": "high",
+    "context": "子节点上报静默恢复:nodes_online=1需恢复HUAWEI-LAPTOP/DOUBAO-WORK-001在线心跳;审批47F470EC已APPROVED"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-16 11:32:21",
+   "status": "consumed",
+   "consumed_at": "2026-10-16 12:00:02",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1792121542-13",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.FEISHU-BOT-FIX.20261016",
+   "action": "inbox_push",
+   "priority": "normal",
+   "value": {
+    "directive_action": "fix_feishu_bot_502",
+    "priority": "high",
+    "context": "飞书机器人feishu-bot 502回调断修复;审批47F470EC已APPROVED"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-16 11:32:22",
+   "status": "consumed",
+   "consumed_at": "2026-10-16 12:00:02",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1792121543-14",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.API-CMD-FIX.20261016",
+   "action": "inbox_push",
+   "priority": "normal",
+   "value": {
+    "directive_action": "fix_api_cmd_channel",
+    "priority": "high",
+    "context": "云端Worker命令队列公网通道/api/cmd/*修复;审批47F470EC已APPROVED"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-16 11:32:23",
+   "status": "consumed",
+   "consumed_at": "2026-10-16 12:00:02",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1792122233-15",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.NODE-RECOVER-EXEC.20261016",
+   "action": "inbox_push",
+   "priority": "normal",
+   "value": {
+    "directive_action": "recover_node_report",
+    "priority": "high",
+    "diagnosis": "nodes_online=1,主网关上报活跃(today149/seq持续),静默在子节点HUAWEI-LAPTOP/DOUBAO-WORK-001",
+    "exec_payload": {
+     "type": "exec_bundle",
+     "steps": [
+      "云端执行侧:核验子节点上报进程是否存活",
+      "恢复/拉起子节点心跳上报worker",
+      "确认nodes_online>=2"
+     ],
+     "note": "具体重启命令需云端运维按实际服务核验填充"
+    },
+    "source": "网关status+任务台账P0-ALERT"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-16 11:43:53",
+   "status": "consumed",
+   "consumed_at": "2026-10-16 12:00:02",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1792122235-16",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.FEISHU-BOT-FIX-EXEC.20261016",
+   "action": "inbox_push",
+   "priority": "normal",
+   "value": {
+    "directive_action": "fix_feishu_bot_502",
+    "priority": "high",
+    "diagnosis": "外部探测feishu-bot路径404(无法精确诊断服务内态),任务台账记录feishu-bot 502",
+    "exec_payload": {
+     "type": "exec_bundle",
+     "steps": [
+      "云端执行侧:核验feishu-bot服务进程/端口",
+      "修复nginx反代到feishu-bot的502",
+      "重启feishu-bot服务并验证回调HTTP 200"
+     ],
+     "note": "具体命令需云端运维按实际服务核验填充"
+    },
+    "source": "任务台账feishu-bot 502待办"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-16 11:43:55",
+   "status": "consumed",
+   "consumed_at": "2026-10-16 12:00:02",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  },
+  {
+   "id": "in-1792122236-17",
+   "key": "KERNEL.EVOLUTION.DIRECTIVE.API-CMD-FIX-EXEC.20261016",
+   "action": "inbox_push",
+   "priority": "normal",
+   "value": {
+    "directive_action": "fix_api_cmd_channel",
+    "priority": "high",
+    "diagnosis": "外部探测/api/cmd/ping返回404未知端点,公网通道未正确路由",
+    "exec_payload": {
+     "type": "exec_bundle",
+     "steps": [
+      "云端执行侧:核验/api/cmd/*路由与nginx配置",
+      "修复Worker命令队列公网通道路由",
+      "验证/api/cmd/*公网可达"
+     ],
+     "note": "具体命令需云端运维按实际服务核验填充"
+    },
+    "source": "外部curl探测(404)+任务台账api-cmd待办"
+   },
+   "did": "DID-BR-000002",
+   "ts": "2026-10-16 11:43:56",
+   "status": "consumed",
+   "consumed_at": "2026-10-16 12:00:02",
+   "result": "ticket_created",
+   "consumer": "DID-BR-000002"
+  }
+ ]
+}
