@@ -1,7 +1,7 @@
-import sqlite3, json, sys, argparse, datetime, re
+import os, sqlite3, json, sys, argparse, datetime, re
 p = argparse.ArgumentParser(); p.add_argument('--last', type=int, default=0); p.add_argument('--limit', type=int, default=50000); p.add_argument('--slim', action='store_true')
 a = p.parse_args()
-db = sqlite3.connect('/www/wwwroot/huodouai.com/zhongshu/data/truth/truth.db')
+db = sqlite3.connect(os.environ.get('TRUTH_DB', './wwwroot/truth.db'))
 rows = db.execute('SELECT seq, key, value, ts, sha, event_id FROM truth WHERE seq > ? ORDER BY seq LIMIT ?', (a.last, a.limit)).fetchall()
 def to_epoch(ts):
     try:

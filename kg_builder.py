@@ -5,8 +5,8 @@
 """
 import sqlite3, json, re
 
-TRUTH_DB = "/www/wwwroot/huodouai.com/zhongshu/data/truth/truth.db"
-KG_DB = "/opt/ZONGYUAN-ROOT/data/knowledge_graph.db"
+TRUTH_DB = os.environ.get("ZY_ROOT", "./wwwroot/huodouai.com/zhongshu/data/truth/truth.db")
+KG_DB = os.environ.get("ZY_ROOT", "./zongyuan-root/data/knowledge_graph.db")
 
 def init_kg():
     conn = sqlite3.connect(KG_DB)

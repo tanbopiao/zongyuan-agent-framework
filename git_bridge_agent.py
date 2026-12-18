@@ -23,7 +23,7 @@ class GitBridgeAgent(AgentBase):
         self.repo_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
         self.ssh_key = r"C:\Users\4906\.ssh\zongyuan_deploy"
         self.cloud_host = "root@www.huodouai.com"
-        self.cloud_path = "/opt/ZONGYUAN-ROOT/"
+        self.cloud_path = os.environ.get("ZY_ROOT", "./zongyuan-root/")
     
     def execute(self, task):
         payload = task.get("payload", {})

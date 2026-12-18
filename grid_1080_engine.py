@@ -17,7 +17,7 @@
   python3 scripts/grid_1080_engine.py --build-data [--data-dir DIR]
   python3 scripts/grid_1080_engine.py --index <truth-ledger.csv> [--out FILE]
 
-数据默认输出 /opt/ZONGYUAN-ROOT/data/（MR-042 权威路径，云机即位即用），
+数据默认输出 ./zongyuan-root/data/（MR-042 权威路径，云机即位即用），
 沙箱可用 GRID1080_DATA_DIR 或 --data-dir 覆盖。
 """
 
@@ -35,7 +35,7 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUTH_PATH = os.path.join(
     REPO_ROOT, "01_ASSETS", "documents", "docs", "code_archive", "grid_1080_engine.py"
 )
-DEFAULT_DATA_DIR = os.environ.get("GRID1080_DATA_DIR") or "/opt/ZONGYUAN-ROOT/data"
+DEFAULT_DATA_DIR = os.environ.get("GRID1080_DATA_DIR") or "./zongyuan-root/data"
 ANCHOR = "Ω₀⊂⊙∞⊂Ω"
 DID = "DID-BR-000002"
 

@@ -3,12 +3,12 @@
 # 职责: SHA256哈希确权 + HASH-LEDGER追加 + Merkle根更新 + 状态快照 + 三远端推送
 # 全链路 trace 覆盖: trace_core 步骤链
 set -e
-ROOT=/opt/ZONGYUAN-ROOT
+ROOT=${ZY_ROOT:-./zongyuan-root}
 LEDGER=$ROOT/var/inbox/HASH-LEDGER-MAIN.csv
 SNAP=$ROOT/var/state-snapshot.json
 TS=$(date "+%Y-%m-%dT%H:%M:%S%z")
 EVENT="AUTO-LOCK-SNAPSHOT-$(date +%Y%m%d-%H%M%S)"
-TRACE_BIN=/opt/ZONGYUAN-ROOT/scripts/trace_core.py
+TRACE_BIN=${ZY_ROOT:-./zongyuan-root}/scripts/trace_core.py
 
 # 启动 trace（缺模块则不阻断原流程）
 TRACE_ID=$(python3 "$TRACE_BIN" start "auto-lock-snapshot" "{\"event\":\"$EVENT\",\"did\":\"DID-BR-000002\"}" 2>/dev/null || echo NA)
@@ -25,8 +25,8 @@ else
   LEDGER_SHA="NA"
 fi
 DB_SHA="NA"
-if [ -f "/www/wwwroot/huodouai.com/zhongshu/data/truth/truth.db" ]; then
-  DB_SHA=$(sha256sum /www/wwwroot/huodouai.com/zhongshu/data/truth/truth.db | cut -d" " -f1)
+if [ -f "${ZY_ROOT:-./wwwroot}huodouai.com/zhongshu/data/truth/truth.db" ]; then
+  DB_SHA=$(sha256sum ${ZY_ROOT:-./wwwroot}/huodouai.com/zhongshu/data/truth/truth.db | cut -d" " -f1)
 fi
 NODES_SHA="NA"
 if [ -f "$ROOT/data/nodes_registry.db" ]; then

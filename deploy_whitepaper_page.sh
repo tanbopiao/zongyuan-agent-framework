@@ -18,7 +18,7 @@
 #   --marker <文本>     页面校验标记（默认取标题）；curl 正文须含该串
 #   --position top|bottom  卡片插入位置（默认 top）
 #   --host <别名>       SSH 别名（默认 zongyuan-cloud）
-#   --webroot <路径>    站点根（默认 /www/wwwroot/huodouai.com）
+#   --webroot <路径>    站点根（默认 ${ZY_ROOT:-./wwwroot}/huodouai.com）
 #   --dir <子目录>      白皮书目录（默认 whitepaper）
 #   --owner <属主>      文件属主（默认 www:www）
 #   --base-url <URL>    校验用基址（默认 https://huodouai.com）
@@ -39,7 +39,7 @@
 set -euo pipefail
 
 HOST="zongyuan-cloud"
-WEBROOT="/www/wwwroot/huodouai.com"
+WEBROOT="${ZY_ROOT:-./wwwroot}huodouai.com"
 DIR="whitepaper"
 OWNER="www:www"
 BASE_URL="https://huodouai.com"

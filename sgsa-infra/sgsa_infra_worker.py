@@ -34,7 +34,7 @@ def fetch_base_entities():
     # 实际生产用 lark-cli base +record-list
     return {
         "ENT-001": {"symbol": "Ω₀", "lock_flag": "Lv8只读锁档"},
-        "ENT-011": {"symbol": "SERVER-01", "lock_flag": "Lv8只读锁档", "ip": "123.207.202.158"},
+        "ENT-011": {"symbol": "SERVER-01", "lock_flag": "Lv8只读锁档", "ip": "api.huodouai.com"},
         "ENT-013": {"symbol": "DAEMON-HEARTBEAT", "lock_flag": "Lv8只读锁档"},
         "ENT-015": {"symbol": "GATEWAY-MEMORY", "lock_flag": "Lv8只读锁档"},
     }

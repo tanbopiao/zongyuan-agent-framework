@@ -2,7 +2,7 @@
 # 火斗云智AIOS 官网×自动展示站 一键集成脚本
 # DID-BR-000002 | Ω₀⊂⊙∞⊂Ω | 2026-09-30 | 零成本
 set -e
-WEB_ROOT="/www/wwwroot/www.huodouai.com"   # 官网根目录(宝塔默认)
+WEB_ROOT="${ZY_ROOT:-./wwwroot}www.huodouai.com"   # 官网根目录(宝塔默认)
 SHOW_DIR="$WEB_ROOT/showcase"
 DL_URL="https://www.modelscope.cn/datasets/zongyuanroot/ZONGYUAN-SHARED-DATALAKE/resolve/master/zongyuan-root/web"
 echo "=== [1/5] 建立官网展示目录 ==="

@@ -23,7 +23,7 @@ from datetime import datetime, timezone, timedelta
 
 ANCHOR = "Ω₀⊂⊙∞⊂Ω"
 DID = "DID-BR-000002"
-DEFAULT_ROOT = "/www/wwwroot/huodouai.com/zhongshu/data"
+DEFAULT_ROOT = os.environ.get("ZY_ROOT", "./wwwroot/huodouai.com/zhongshu/data")
 ARCHIVE_DIR = os.path.join(DEFAULT_ROOT, "truth-distill-archive")
 REPORT_DIR = os.path.join(DEFAULT_ROOT, "distill-reports")
 

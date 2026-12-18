@@ -15,7 +15,7 @@ NODES = [
     {"node": "hub-central-agent",           "tier": "T4", "caps": ["truth.anchor", "model.pool.dispatch", "asset.lock", "meta_rule.execute"], "note": "主节点: 全域真值锚定/多模型调度/资产锁档(身份卡权限)"},
     {"node": "NODE-DEV-DOUBAO-WORK-001",    "tier": "T2", "caps": ["repo.write", "truth.report", "doc.archive"], "note": "开发节点: 仓仓推进/真值上报(source_node实据)"},
     {"node": "NODE-MI-V5-001",              "tier": "T2", "caps": ["repo.write", "truth.report"], "note": "v5并行节点(握手rebase吸收其commit实据)"},
-    {"node": "ZR-CLOUD-HUB-123.207.202.158", "tier": "T3", "caps": ["truth.consume", "heartbeat", "auto_reporter_v1.lock", "evolution.route"], "note": "云端中枢: 心跳/消费/自动锁档(HEARTBEAT+LEDGER实据)"},
+    {"node": "ZR-CLOUD-HUB", "tier": "T3", "caps": ["truth.consume", "heartbeat", "auto_reporter_v1.lock", "evolution.route"], "note": "云端中枢: 心跳/消费/自动锁档(HEARTBEAT+LEDGER实据)"},
     {"node": "auto_reporter_v1",             "tier": "T2", "caps": ["ledger.append", "truth.report"], "note": "云端自动上报器(锁档事件source实据)"},
     {"node": "steady_evolve-worker",         "tier": "T1", "caps": ["heartbeat", "task.poll"], "note": "进化心跳worker: 只读轮询+心跳"},
 ]

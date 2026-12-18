@@ -8,7 +8,7 @@
 # ============================================================
 set -e
 SRC="$1"; DEST="${2:-$(basename "$1")}"
-REMOTE=/opt/ZONGYUAN-ROOT
+REMOTE=${ZY_ROOT:-./zongyuan-root}
 TS=$(date +%Y%m%dT%H%M%S)
 [ -z "$SRC" ] && { echo "用法: $0 <源文件|目录> [云端目标相对路径]"; exit 1; }
 [ ! -e "$SRC" ] && { echo "[FAIL] 源不存在: $SRC"; exit 1; }

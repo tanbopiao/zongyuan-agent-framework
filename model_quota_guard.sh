@@ -3,8 +3,8 @@
 # L0 元宪法：风险最小 > 成本最小 > 收益最大
 
 LOG_FILE="/var/log/model_quota.log"
-DAILY_COST_FILE="/opt/ZONGYUAN-ROOT/config/daily_cost.json"
-QUOTA_CONFIG="/opt/ZONGYUAN-ROOT/00_KERNEL/legacy/Ω-Brainμ/config.json"
+DAILY_COST_FILE="${ZY_ROOT:-./zongyuan-root}/config/daily_cost.json"
+QUOTA_CONFIG="${ZY_ROOT:-./zongyuan-root}/00_KERNEL/legacy/Ω-Brainμ/config.json"
 
 # 阈值 (从配置读取)
 DAILY_LIMIT=${1:-15}
